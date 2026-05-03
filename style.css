@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Accordion Container */
+.accordion {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Individual Accordion Item */
+/* Individual Accordion Item */
+.accordion-item {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Header Styling */
+.accordion-header {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #1f2937;
+  cursor: pointer;
+}
+
+/* Content Area - Hidden by default */
+.accordion-content {
+  display: none; 
+  padding: 0 20px 20px;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* The Magic Rule: 
+   When the PARENT has the .active class, 
+   show the child .accordion-content
+*/
+.accordion-item.active .accordion-content {
+  display: block;
+}
